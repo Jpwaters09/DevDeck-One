@@ -3,7 +3,7 @@ title: "DevDeck One: an open-source Linux phone for building electronics anywher
 github: "https://github.com/Jpwaters09/DevDeck"
 description: "DevDeck is an open-source, modular Linux phone combining a smartphone, portable computer and electronics development platform in one device.\n\nPowered by a Raspberry Pi Compute Module 5, it features a touchscreen, camera, 4G, GPS, a range of built-in sensors, NFC and a rechargeable battery, all housed in a custom 3D-printed enclosure.\n\nAn onboard ESP32-S3 exposes GPIO pins, allowing users to connect and control their own electronic circuits on the go. Replaceable modules make the hardware repairable and upgradeable.\n\nDevDeck will also feature a custom interface, SDK, on-device AI and HDMI desktop mode, making it a versatile platform for communication, computing and electronics experimentation."
 created_at: "2026-12-12"
-total_time: "14h"
+total_time: "26h"
 ---
 
 # December 13, 2026: Researched and found suitable componenets
@@ -61,9 +61,25 @@ Also mapped every I2C address to avoid conflicts.
 # December 18, 2026: Finished off the BOM and started the schematic
 <!-- fabricate:entry 6792 -->
 
-Added a WIFI/Bluetooth antenna, and a multiplexer for the audio circuit to the BOM.
+Added a WIFI/Bluetooth antenna to the BOM.
 Started the schematic in KiCad, added the USB-C, USB PD IC, and battery charging IC symbols, and wired them up.
 
 ![](https://fabricate.hackclub-assets.com/f3b967c3cb9878fd234b041d8b4639c07f07f653ea32d22921d7e9f09aaaacf5/image-png/image_2026-12-18_192818150.png)
 
 **Total time spent: 5h**
+
+# December 22, 2026: Finished the power schematics, starting CM5 and cellular
+<!-- fabricate:entry 7393 -->
+
+Finished and revised the power input and charging, and the power regulation schematics.
+Started the compute module and cellular schematics.
+Removed some unneeded components from the BOM.
+Added a 3.8V boost converter to the BOM to power the modem.
+Changed the modem to EG25GGB-256-SGNS as the last one did not support VoLTE.
+
+![](https://fabricate.hackclub-assets.com/6e9a2cc74aa8b74af72b525d518ef99976ee2e03e76529fa748e4728c52d1257/image-png/image.png)
+![](https://fabricate.hackclub-assets.com/63121abc353c0d2231db5bae06e2b5ae7af802722a4b5d3c49e246c6fcd926d6/image-png/image.png)
+![](https://fabricate.hackclub-assets.com/8048527a728375b15acf7600419ac22443b8797d7a9871c4a1b13d4cfce512d3/image-png/image.png)
+![](https://fabricate.hackclub-assets.com/622b771167afdefa9b77fd244f1bc67da984267441de2694e42a3646491bb1f6/image-png/image.png)
+
+**Total time spent: 12h**
