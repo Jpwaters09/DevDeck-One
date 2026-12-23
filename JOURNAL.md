@@ -3,7 +3,7 @@ title: "DevDeck One: an open-source Linux phone for building electronics anywher
 github: "https://github.com/Jpwaters09/DevDeck"
 description: "DevDeck is an open-source, modular Linux phone combining a smartphone, portable computer and electronics development platform in one device.\n\nPowered by a Raspberry Pi Compute Module 5, it features a touchscreen, camera, 4G, GPS, a range of built-in sensors, NFC and a rechargeable battery, all housed in a custom 3D-printed enclosure.\n\nAn onboard ESP32-S3 exposes GPIO pins, allowing users to connect and control their own electronic circuits on the go. Replaceable modules make the hardware repairable and upgradeable.\n\nDevDeck will also feature a custom interface, SDK, on-device AI and HDMI desktop mode, making it a versatile platform for communication, computing and electronics experimentation."
 created_at: "2026-12-12"
-total_time: "26h"
+total_time: "28h"
 ---
 
 # December 13, 2026: Researched and found suitable componenets
@@ -83,3 +83,13 @@ Changed the modem to EG25GGB-256-SGNS as the last one did not support VoLTE.
 ![](https://fabricate.hackclub-assets.com/622b771167afdefa9b77fd244f1bc67da984267441de2694e42a3646491bb1f6/image-png/image.png)
 
 **Total time spent: 12h**
+
+# December 23, 2026: Finishing the cellular schematic
+<!-- fabricate:entry 7526 -->
+
+Connected the modem STATUS pin via a level shifter to allow the ATtiny to check the status.
+Connected a transistor to the WAKEUP_IN pin on the modem to allow the ATtiny to put the modem into or out of sleep mode, and connected another transistor to the AP_READY to allow the ATtiny to tell the modem that the CM5 is entering sleep mode.
+
+![](https://fabricate.hackclub-assets.com/13db4478a500f38ce71b87b325a7ce0e3508f1080b0e328c0389d7216b610c91/image-png/image.png)
+
+**Total time spent: 2h**
