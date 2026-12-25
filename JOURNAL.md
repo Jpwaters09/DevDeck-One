@@ -3,7 +3,7 @@ title: "DevDeck One: an open-source Linux phone for building electronics anywher
 github: "https://github.com/Jpwaters09/DevDeck"
 description: "DevDeck is an open-source, modular Linux phone combining a smartphone, portable computer and electronics development platform in one device.\n\nPowered by a Raspberry Pi Compute Module 5, it features a touchscreen, camera, 4G, GPS, a range of built-in sensors, NFC and a rechargeable battery, all housed in a custom 3D-printed enclosure.\n\nAn onboard ESP32-S3 exposes GPIO pins, allowing users to connect and control their own electronic circuits on the go. Replaceable modules make the hardware repairable and upgradeable.\n\nDevDeck will also feature a custom interface, SDK, on-device AI and HDMI desktop mode, making it a versatile platform for communication, computing and electronics experimentation."
 created_at: "2026-12-12"
-total_time: "28h"
+total_time: "33h"
 ---
 
 # December 13, 2026: Researched and found suitable componenets
@@ -93,3 +93,13 @@ Connected a transistor to the WAKEUP_IN pin on the modem to allow the ATtiny to 
 ![](https://fabricate.hackclub-assets.com/13db4478a500f38ce71b87b325a7ce0e3508f1080b0e328c0389d7216b610c91/image-png/image.png)
 
 **Total time spent: 2h**
+
+# December 25, 2026: Finished the cellular schematic, starting the audio one
+<!-- fabricate:entry 7768 -->
+
+Checked all connections and component values in the cellular schematic.
+Started the audio schematic - wired up the audio codec to the amp, speakers and microphones.
+
+![](https://fabricate.hackclub-assets.com/13777a1d03a22e62dba52d880cbbc358b6a7c419a393c7a0eae8edf294c8c48b/image-png/image.png)
+
+**Total time spent: 5h**
