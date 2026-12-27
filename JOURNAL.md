@@ -3,7 +3,7 @@ title: "DevDeck One: an open-source Linux phone for building electronics anywher
 github: "https://github.com/Jpwaters09/DevDeck"
 description: "DevDeck is an open-source, modular Linux phone combining a smartphone, portable computer and electronics development platform in one device.\n\nPowered by a Raspberry Pi Compute Module 5, it features a touchscreen, camera, 4G, GPS, a range of built-in sensors, NFC and a rechargeable battery, all housed in a custom 3D-printed enclosure.\n\nAn onboard ESP32-S3 exposes GPIO pins, allowing users to connect and control their own electronic circuits on the go. Replaceable modules make the hardware repairable and upgradeable.\n\nDevDeck will also feature a custom interface, SDK, on-device AI and HDMI desktop mode, making it a versatile platform for communication, computing and electronics experimentation."
 created_at: "2026-12-12"
-total_time: "33h"
+total_time: "36h"
 ---
 
 # December 13, 2026: Researched and found suitable componenets
@@ -103,3 +103,20 @@ Started the audio schematic - wired up the audio codec to the amp, speakers and 
 ![](https://fabricate.hackclub-assets.com/13777a1d03a22e62dba52d880cbbc358b6a7c419a393c7a0eae8edf294c8c48b/image-png/image.png)
 
 **Total time spent: 5h**
+
+# December 27, 2026: Checked every schematic
+<!-- fabricate:entry 8051 -->
+
+Went through every component in each schematic and checked if they connect to the right components, ended up changing many connections including:
+ - Added pull-up resistors to SCL/SDA data lines in the power input and regulation schematic
+ - Added a MOSFET to PMIC_ENABLE pin on CM5
+ - Added pull-up resistors to RESET_N, PWRKEY and STATUS pins on the modem
+ - Connected up the audio jack to the codec
+
+![](https://fabricate.hackclub-assets.com/10782a8a40cf96f62547322bb90f0172473fee5c7b93797519bcfbd01d06c8e6/image-png/image.png)
+![](https://fabricate.hackclub-assets.com/20e99758fb3afdc6135589114c9931472f56d8dfeaf99854f7c58f5b40ba7187/image-png/image.png)
+![](https://fabricate.hackclub-assets.com/dd39c298ea755687961e9b9024ccb59f2b7acc393f2048c2b9a9e2b36715c5bc/image-png/image.png)
+![](https://fabricate.hackclub-assets.com/b5ddab263744199ea8afa0f28be1519959a1c72b2cb08960009b0e8b5b111369/image-png/image.png)
+![](https://fabricate.hackclub-assets.com/22f120935089dc2ec427bfe0576e9646a97262dc0e06e1297aef300cc192f341/image-png/image.png)
+
+**Total time spent: 3h**
