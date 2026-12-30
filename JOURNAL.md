@@ -94,11 +94,11 @@ Connected a transistor to the WAKEUP_IN pin on the modem to allow the ATtiny to 
 
 **Total time spent: 2h**
 
-# December 25, 2026: Finished the cellular schematic, starting the audio one
+# December 25, 2026: Finished the cellular and audio schematics
 <!-- fabricate:entry 7768 -->
 
 Checked all connections and component values in the cellular schematic.
-Started the audio schematic - wired up the audio codec to the amp, speakers and microphones.
+Finished the audio schematic - wired up the audio codec to the amp, speakers and microphones.
 
 ![](https://fabricate.hackclub-assets.com/13777a1d03a22e62dba52d880cbbc358b6a7c419a393c7a0eae8edf294c8c48b/image-png/image.png)
 
