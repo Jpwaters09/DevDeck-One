@@ -3,10 +3,10 @@ title: "DevDeck One: an open-source Linux phone for building electronics anywher
 github: "https://github.com/Jpwaters09/DevDeck"
 description: "DevDeck is an open-source, modular Linux phone combining a smartphone, portable computer and electronics development platform in one device.\n\nPowered by a Raspberry Pi Compute Module 5, it features a touchscreen, camera, 4G, GPS, a range of built-in sensors, NFC and a rechargeable battery, all housed in a custom 3D-printed enclosure.\n\nAn onboard ESP32-S3 exposes GPIO pins, allowing users to connect and control their own electronic circuits on the go. Replaceable modules make the hardware repairable and upgradeable.\n\nDevDeck will also feature a custom interface, SDK, on-device AI and HDMI desktop mode, making it a versatile platform for communication, computing and electronics experimentation."
 created_at: "2026-12-12"
-total_time: "36h"
+total_time: "42h"
 ---
 
-# December 13, 2026: Researched and found suitable componenets
+# December 13, 2026: Researched and found suitable components
 <!-- fabricate:entry 6198 -->
 
 Compiled the following into the BOM file (more components to be added later, these are the main ones):
@@ -120,3 +120,17 @@ Went through every component in each schematic and checked if they connect to th
 ![](https://fabricate.hackclub-assets.com/22f120935089dc2ec427bfe0576e9646a97262dc0e06e1297aef300cc192f341/image-png/image.png)
 
 **Total time spent: 3h**
+
+# December 30, 2026: Created the ports, sensors, haptic and NFC schematics
+<!-- fabricate:entry 8587 -->
+
+- Changed the power input on the USB protection diode in the power input and charging schematic to the 5V net instead of 5V_BOOST, also done the same for the one in the cellular schematic
+- Created and finished the ports schematic (includes DSI connectors for camera and display, ESD protected micro HDMI port, and ESD protected micro SD card slot with controller)
+- Created and finished the sensors schematic (includes accelerometer and gyroscope IC, magnetic sensor IC, and proximity and ambient light sensor IC)
+- Created and finished the haptics and NFC schematic (includes NFC IC, NFC coil, NFC crystal, vibration motor driver and vibration motor)
+
+![](https://fabricate.hackclub-assets.com/a6e91725429cc8d735595904a80f50a4635f0c1c354be57c550ed6aefbc186e2/image-png/image.png)
+![](https://fabricate.hackclub-assets.com/a1eda765a84ed4d7d6da088c05d41c906cf425676585bf2134a789b14cdeb375/image-png/image.png)
+![](https://fabricate.hackclub-assets.com/6f0e24cced8989589757c094cf4b9316b0a0d3336036069a22320999e313199f/image-png/image.png)
+
+**Total time spent: 6h**
