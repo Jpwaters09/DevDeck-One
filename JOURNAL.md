@@ -3,7 +3,7 @@ title: "DevDeck One: an open-source Linux phone for building electronics anywher
 github: "https://github.com/Jpwaters09/DevDeck"
 description: "DevDeck is an open-source, modular Linux phone combining a smartphone, portable computer and electronics development platform in one device.\n\nPowered by a Raspberry Pi Compute Module 5, it features a touchscreen, camera, 4G, GPS, a range of built-in sensors, NFC and a rechargeable battery, all housed in a custom 3D-printed enclosure.\n\nAn onboard ESP32-S3 exposes GPIO pins, allowing users to connect and control their own electronic circuits on the go. Replaceable modules make the hardware repairable and upgradeable.\n\nDevDeck will also feature a custom interface, SDK, on-device AI and HDMI desktop mode, making it a versatile platform for communication, computing and electronics experimentation."
 created_at: "2026-12-12"
-total_time: "42h"
+total_time: "48h"
 ---
 
 # December 13, 2026: Researched and found suitable components
@@ -132,5 +132,29 @@ Went through every component in each schematic and checked if they connect to th
 ![](https://fabricate.hackclub-assets.com/a6e91725429cc8d735595904a80f50a4635f0c1c354be57c550ed6aefbc186e2/image-png/image.png)
 ![](https://fabricate.hackclub-assets.com/a1eda765a84ed4d7d6da088c05d41c906cf425676585bf2134a789b14cdeb375/image-png/image.png)
 ![](https://fabricate.hackclub-assets.com/6f0e24cced8989589757c094cf4b9316b0a0d3336036069a22320999e313199f/image-png/image.png)
+
+**Total time spent: 6h**
+
+# December 31, 2026: Finishing the schematics
+<!-- fabricate:entry 8676 -->
+
+Added the microcontrollers schematic (added the ATtiny, ESP32, GPIO expander, and 40-pin header).
+Added the torch driver and LED to the torch and sensors schematic.
+Added power, volume and action buttons to the ports and buttons schematic.
+Removed the 1.8V supply as it was not needed.
+Tidied up all schematics - added boxes and labels around components to make it easier to read.
+Changed the magnetic sensor to a more up-to-date one as the previous one was obsolete.
+Removed the STATUS connection on the modem as there was not enough pins on the ATtiny.
+Added CM5 I2C devices to one bus to save on pins.
+
+![](https://fabricate.hackclub-assets.com/6a5ad0f689b2f7e7e54e98a4a6c1a772ec9da4c9e553a2d7530c2dc0cfbf56cc/image-png/image.png)
+![](https://fabricate.hackclub-assets.com/dabfe7e2dcfef1bf50562ff5246b9d746d7593129a2eeeb5f127ab58869b6f9e/image-png/image.png)
+![](https://fabricate.hackclub-assets.com/47fc95b0e15499ae9952c885af5a62bc13fe010ed4eea7d5067eff64ba5a0e05/image-png/image.png)
+![](https://fabricate.hackclub-assets.com/360f4a6b19e1eb6380c93cd2147c5c1b33c406834db6807c7ec36dccc5f16739/image-png/image.png)
+![](https://fabricate.hackclub-assets.com/4786b379142aeb3d8bd74bfcd2cc816ff8c8386d4edbc07c8f1a688ac96c0a1a/image-png/image.png)
+![](https://fabricate.hackclub-assets.com/ae9275edfccf1d4e264c82db9d630249f91a106a0c39960a9118f81bc01281c6/image-png/image.png)
+![](https://fabricate.hackclub-assets.com/a1841cac9f23bc5b88c8ee5391421b8403fdb6b89542bc295d33edb298e6246e/image-png/image.png)
+![](https://fabricate.hackclub-assets.com/be2d76ab72f9e27ce285665616d7bef7bf90c9fde4834cf07f9b463330298b58/image-png/image.png)
+![](https://fabricate.hackclub-assets.com/6f4c537f009962418a8eafe6df77381a301247de5f538ab54acb1a8316afb3bb/image-png/image.png)
 
 **Total time spent: 6h**
