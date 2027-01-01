@@ -3,7 +3,7 @@ title: "DevDeck One: an open-source Linux phone for building electronics anywher
 github: "https://github.com/Jpwaters09/DevDeck"
 description: "DevDeck is an open-source, modular Linux phone combining a smartphone, portable computer and electronics development platform in one device.\n\nPowered by a Raspberry Pi Compute Module 5, it features a touchscreen, camera, 4G, GPS, a range of built-in sensors, NFC and a rechargeable battery, all housed in a custom 3D-printed enclosure.\n\nAn onboard ESP32-S3 exposes GPIO pins, allowing users to connect and control their own electronic circuits on the go. Replaceable modules make the hardware repairable and upgradeable.\n\nDevDeck will also feature a custom interface, SDK, on-device AI and HDMI desktop mode, making it a versatile platform for communication, computing and electronics experimentation."
 created_at: "2026-12-12"
-total_time: "49h"
+total_time: "54h"
 ---
 
 # December 13, 2026: Researched and found suitable components
@@ -168,3 +168,27 @@ Added test points to the 5V load switch EN pin and to the 5V regulator EN pin so
 ![](https://fabricate.hackclub-assets.com/5a08a31ffb9c973dc0f289caf191e7fad2df495968761987012bbcdadaa11c0e/image-png/image.png)
 
 **Total time spent: 1h**
+
+# January 1, 2027 (entry 2): Assigned all footprints and made some changes
+<!-- fabricate:entry 8801 -->
+
+Checked all of the wiring in each schematic.
+Changed the VBUS MOSFET to a more suitable one that should not overheat.
+Added a test point from 3.3V to the FLASH_MODE net label so the CM5 can be flashed while the ATtiny does not have any firmware.
+Added mounting holes to the compute module schematic so the heatsink can be mounted, also added mounting holes to the ports and buttons schematic so the board can be mounted to the housing.
+Added a connector to power the display.
+Assigned all footprints to every component.
+
+Added the following components to the BOM:
+ - Battery JST connector
+ - 3.3V regulator inductor
+ - Battery management, 5v regulator and torch driver inductor
+ - Torch driver inductor
+ - NFC controller inductor (120nH, 150nH and 180nH)
+ - Modem transistors
+
+![](https://fabricate.hackclub-assets.com/28d82e82531180268eab46b23ee7d7e50719eeb2f0bc6a70dba0b042ef33a616/image-png/image.png)
+![](https://fabricate.hackclub-assets.com/b8dc0b8fc713614ffc6ed03aa09be7f4135e5015708be2fee528760b844af9fd/image-png/image.png)
+![](https://fabricate.hackclub-assets.com/6dadce4ea4dff8a45d01f9f17abaae06ab3c981c4b51db9e541f3489783d6216/image-png/image.png)
+
+**Total time spent: 5h**
