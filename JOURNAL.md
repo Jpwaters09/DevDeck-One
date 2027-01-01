@@ -3,7 +3,7 @@ title: "DevDeck One: an open-source Linux phone for building electronics anywher
 github: "https://github.com/Jpwaters09/DevDeck"
 description: "DevDeck is an open-source, modular Linux phone combining a smartphone, portable computer and electronics development platform in one device.\n\nPowered by a Raspberry Pi Compute Module 5, it features a touchscreen, camera, 4G, GPS, a range of built-in sensors, NFC and a rechargeable battery, all housed in a custom 3D-printed enclosure.\n\nAn onboard ESP32-S3 exposes GPIO pins, allowing users to connect and control their own electronic circuits on the go. Replaceable modules make the hardware repairable and upgradeable.\n\nDevDeck will also feature a custom interface, SDK, on-device AI and HDMI desktop mode, making it a versatile platform for communication, computing and electronics experimentation."
 created_at: "2026-12-12"
-total_time: "48h"
+total_time: "49h"
 ---
 
 # December 13, 2026: Researched and found suitable components
@@ -158,3 +158,13 @@ Added CM5 I2C devices to one bus to save on pins.
 ![](https://fabricate.hackclub-assets.com/6f4c537f009962418a8eafe6df77381a301247de5f538ab54acb1a8316afb3bb/image-png/image.png)
 
 **Total time spent: 6h**
+
+# January 1, 2027: Checked the microcontroller schematic and added test points
+<!-- fabricate:entry 8728 -->
+
+Check every connection on the ATtiny, ESP32, GPIO expander and the 40-pin header.
+Added test points to the 5V load switch EN pin and to the 5V regulator EN pin so the CM5 can be powered while flashing the ATtiny (power management microcontroller).
+
+![](https://fabricate.hackclub-assets.com/5a08a31ffb9c973dc0f289caf191e7fad2df495968761987012bbcdadaa11c0e/image-png/image.png)
+
+**Total time spent: 1h**
